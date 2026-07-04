@@ -1,0 +1,18 @@
+.vscode/
+outputs
+outputs_test
+checkpoints
+__pycache__
+*/__pycache__
+*.pyc
+gradio*
+.venv/
+
+# vídeo de input do usuário e resultados do benchmark TUM (arquivos grandes, não versionar)
+assets/example_videos/input_video.mp4
+benchmark/dataset_extract/dataset/
+benchmark/dataset_extract/tum_video.json
+benchmark/outputs_tum/
+
+.claude
+CLAUDE.md
